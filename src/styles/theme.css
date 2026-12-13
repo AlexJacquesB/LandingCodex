@@ -1,0 +1,64 @@
+/* Edita estas variables para personalizar toda la plantilla. */
+@theme {
+  --color-primary: #324ee5;
+  --color-primary-hover: #243ac3;
+  --color-primary-foreground: #fff;
+  --color-secondary: #edf0fd;
+  --color-accent: #3650de;
+  --color-background: #fafaf7;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f0f1eb;
+  --color-border: #d8dad4;
+  --color-text: #1c201e;
+  --color-text-muted: #59605c;
+  --color-success: #216843;
+  --color-error: #a52234;
+  --color-warning: #795300;
+  --font-heading: "DM Sans Variable", "Arial", sans-serif;
+  --font-body: "DM Sans Variable", "Arial", sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+  --text-label: 0.69rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-display: clamp(3.5rem, 6.55vw, 6.05rem);
+  --text-section: clamp(2.55rem, 4.1vw, 4.05rem);
+  --radius-sm: 0.4rem;
+  --radius-md: 0.65rem;
+  --radius-lg: 1rem;
+  --shadow-sm: 0 3px 10px #14203a0b;
+  --shadow-md: 0 9px 24px #14203a12;
+  --shadow-lg: 0 24px 90px #11182f40;
+}
+@theme inline {
+  --color-foreground: var(--color-text);
+  --color-muted: var(--color-text-muted);
+}
+:root {
+  color-scheme: light;
+  --container-max-width: 81rem;
+  --header-height: 4.85rem;
+  --motion: 160ms;
+  --art-ink: #243764;
+  --art-paper: #d7e2fb;
+  --backdrop: #11172a99;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-primary: #a9b7ff;
+  --color-primary-hover: #c4ceff;
+  --color-primary-foreground: #151c3b;
+  --color-secondary: #272d47;
+  --color-accent: #a9b7ff;
+  --color-background: #171b1b;
+  --color-surface: #202525;
+  --color-surface-hover: #292f2e;
+  --color-border: #414846;
+  --color-text: #f6f6ef;
+  --color-text-muted: #c1c8c4;
+  --color-success: #8de0a7;
+  --color-error: #ffaab1;
+  --color-warning: #ffda80;
+  --shadow-sm: 0 3px 12px #0002;
+  --shadow-md: 0 8px 30px #0003;
+  --shadow-lg: 0 24px 90px #0008;
+}
